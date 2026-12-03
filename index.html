@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi primer sitio con Docker</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <main class="contenedor">
+        <section class="tarjeta">
+            <span class="etiqueta">Docker + Nginx</span>
+
+            <h1>Mi primer sitio web en un contenedor soy Derek</h1>
+
+            <p>
+                Esta aplicación HTML está siendo servida desde
+                un contenedor Docker que utiliza Nginx. Vamos a probar si funciona.
+            </p>
+
+            <button id="botonSaludo">
+                Probar aplicación
+            </button>
+
+            <p id="resultado"></p>
+        </section>
+    </main>
+
+    <script>
+        const boton = document.getElementById("botonSaludo");
+        const resultado = document.getElementById("resultado");
+
+        boton.addEventListener("click", function () {
+            resultado.textContent =
+                "El sitio funciona correctamente dentro de Docker. (Hasta la gaza)";
+        });
+    </script>
+</body>
+</html>
